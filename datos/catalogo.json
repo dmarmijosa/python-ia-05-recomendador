@@ -1,0 +1,9 @@
+[
+  {"id":"c01","titulo":"Python con ejemplos","tipo":"curso","etiquetas":["python","programación","principiante"]},
+  {"id":"c02","titulo":"Exploración de datos","tipo":"curso","etiquetas":["python","datos","visualización"]},
+  {"id":"l01","titulo":"La biblioteca de los robots","tipo":"libro","etiquetas":["robots","ficción","aventura"]},
+  {"id":"l02","titulo":"Cuaderno visual de datos","tipo":"libro","etiquetas":["datos","visualización","principiante"]},
+  {"id":"p01","titulo":"La expedición del autómata","tipo":"película","etiquetas":["robots","ficción","aventura"]},
+  {"id":"p02","titulo":"Montañas de papel","tipo":"película","etiquetas":["naturaleza","arte","aventura"]},
+  {"id":"c03","titulo":"Introducción a los robots","tipo":"curso","etiquetas":["robots","programación","principiante"]}
+]
