@@ -1,5 +1,8 @@
 # Recomendador de contenidos por etiquetas
 
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3670A0?logo=python&logoColor=ffdd54)](https://www.python.org/)
+[![Pruebas con unittest](https://img.shields.io/badge/Pruebas-unittest-5B6472)](https://docs.python.org/3/library/unittest.html)
+
 Un recomendador local que sugiere cursos, libros y películas de un catálogo ficticio. Explica cada sugerencia mostrando las etiquetas compartidas. Es una introducción al filtrado por contenido: no entrena un modelo ni consulta servicios externos.
 
 ## Probarlo
